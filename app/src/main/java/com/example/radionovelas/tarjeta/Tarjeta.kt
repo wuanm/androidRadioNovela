@@ -3,8 +3,10 @@ package com.example.radionovelas.tarjeta
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 import androidx.room.ColumnInfo
+import androidx.room.Index
 
-@Entity(tableName = "tarjetas")
+@Entity(tableName = "tarjetas",
+    indices = [Index(value = ["nombre"], unique = true)])
 data class Tarjeta (
     @PrimaryKey(autoGenerate = true)
     val id: Int = 0,

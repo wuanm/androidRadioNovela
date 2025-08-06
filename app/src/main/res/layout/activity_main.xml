@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
     <LinearLayout
-        xmlns:android="http://schemas.android.com/apk/res/android"
-        xmlns:app="http://schemas.android.com/apk/res-auto"
         android:id="@+id/activityMain"
        android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:paddingTop="16dp"
+        android:fitsSystemWindows="true">
+
+
+        <include
+            layout="@layout/activiti_imagen_kaliman"
+            android:id="@+id/activityMainKaliman"/>
 
 
         <androidx.appcompat.widget.Toolbar
@@ -41,4 +53,15 @@
 
         </androidx.recyclerview.widget.RecyclerView>
 
+
+
     </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+
+
+</FrameLayout>

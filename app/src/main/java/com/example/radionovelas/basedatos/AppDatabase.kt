@@ -6,11 +6,13 @@ import com.example.radionovelas.tarjeta.Tarjeta
 import androidx.room.Database
 import androidx.room.Room
 
-@Database(entities = [Tarjeta :: class],version = 3)
+@Database(entities = [Tarjeta :: class,Capitulos:: class],version = 20)
 abstract class AppDatabase : RoomDatabase(){
 
 //obtenemos el dao de la base de datos
 abstract fun novelaDao() : novelaDao
+abstract fun capituloDao() : CapituloDao
+
 
 //creamos la intancia de la base de datos
 companion object {

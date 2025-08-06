@@ -37,6 +37,13 @@ class RepositorioNovelas(context : Context) {
         }
     }
 
+    //eliminar un rango de novelas
+    fun eliminarRangoNovelas(rangoInicio: Int, rangoFinal: Int) {
+        CoroutineScope(Dispatchers.IO).launch {
+            dao.eliminarRangoNovelas(rangoInicio, rangoFinal)
+        }
+    }
+
     //obtener todas las novelas de la base de datos
     suspend fun obtenerTodasLasNovelas() : List<Tarjeta> {
 
